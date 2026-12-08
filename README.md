@@ -10,10 +10,10 @@
 
 <br/>
 
-<!-- Profile views + follower badges -->
-[![](https://visitcount.itsvg.in/api?id=GARJE-01&label=Profile%20Views&color=0&icon=5&pretty=true)](https://visitcount.itsvg.in)
-[![GitHub followers](https://img.shields.io/github/followers/GARJE-01?label=Followers&style=social)](https://github.com/GARJE-01)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/mayurgarjeofficial)
+<!-- Profile views (left) + followers + LinkedIn -->
+<img src="https://komarev.com/ghpvc/?username=GARJE-01&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+<a href="https://github.com/GARJE-01"><img src="https://img.shields.io/github/followers/GARJE-01?label=Followers&style=social" alt="GitHub followers" /></a>
+<a href="https://www.linkedin.com/in/mayurgarjeofficial"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin" alt="LinkedIn" /></a>
 
 <br/>
 
@@ -110,9 +110,14 @@ _Cisco Certified Network Associate — Passed June 2026_
 - Inter-VLAN routing via Layer 3 switch
 - ACLs for security policies
 
-<img src="./icons/cisco.svg" width="44" height="44" title="Cisco Packet Tracer" alt="Cisco Packet Tracer" />
-&nbsp;![Protocol](https://img.shields.io/badge/Protocol-OSPF-00D4FF?style=flat-square)
-![Concept](https://img.shields.io/badge/Concept-VLANs%20%7C%20ACLs%20%7C%20STP-blue?style=flat-square)
+<p>
+  <img src="./icons/cisco.svg" width="44" height="44" title="Cisco Packet Tracer" alt="Cisco Packet Tracer" />
+  <img src="./icons/vmware.svg" width="44" height="44" title="VMware" alt="VMware" />
+  &nbsp;<img src="https://img.shields.io/badge/Protocol-OSPF-00D4FF?style=flat-square" alt="OSPF" />
+  <img src="https://img.shields.io/badge/Concept-VLANs%20%7C%20ACLs%20%7C%20STP-blue?style=flat-square" alt="VLANs | ACLs | STP" />
+</p>
+
+<a href="https://github.com/GARJE-01/Mini-Enterprise-Network"><img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Mini-Enterprise-Network repo" /></a>
 
 ---
 
@@ -122,10 +127,14 @@ _Cisco Certified Network Associate — Passed June 2026_
 - Backend API handling application-network data flow
 - Real-world simulation of enterprise system integration
 
-<img src="https://skillicons.dev/icons?i=nodejs" width="44" height="44" title="Node.js" alt="Node.js" />
-<img src="https://skillicons.dev/icons?i=react" width="44" height="44" title="React" alt="React" />
-<img src="https://skillicons.dev/icons?i=mysql" width="44" height="44" title="MySQL" alt="MySQL" />
-&nbsp;![Architecture](https://img.shields.io/badge/Pattern-Client--Server-00D4FF?style=flat-square)
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs" width="44" height="44" title="Node.js" alt="Node.js" />
+  <img src="https://skillicons.dev/icons?i=react" width="44" height="44" title="React" alt="React" />
+  <img src="https://skillicons.dev/icons?i=mysql" width="44" height="44" title="MySQL" alt="MySQL" />
+  &nbsp;<img src="https://img.shields.io/badge/Pattern-Client--Server-00D4FF?style=flat-square" alt="Client-Server" />
+</p>
+
+<a href="https://github.com/GARJE-01/FlowTech"><img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="FlowTech repo" /></a>
 
 ---
 
@@ -135,18 +144,28 @@ _Cisco Certified Network Associate — Passed June 2026_
 - Demonstrates real cloud networking and security group configuration
 - Application-layer interaction with AWS networking services
 
-<img src="https://skillicons.dev/icons?i=aws" width="44" height="44" title="AWS (EC2 + RDS)" alt="AWS" />
-&nbsp;![Cloud](https://img.shields.io/badge/Concept-Cloud%20Networking-orange?style=flat-square)
+<p>
+  <img src="https://skillicons.dev/icons?i=aws" width="44" height="44" title="AWS (EC2 + RDS)" alt="AWS" />
+  &nbsp;<img src="https://img.shields.io/badge/Concept-Cloud%20Networking-orange?style=flat-square" alt="Cloud Networking" />
+</p>
+
+<a href="https://github.com/GARJE-01/Expense-Tracker-cloud-computing"><img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Expense-Tracker-cloud-computing repo" /></a>
 
 ---
 
-### 🟣 Blockchain Digital Identity System
-> Decentralized architecture with distributed node communication
-- Demonstrates peer-to-peer network fundamentals
-- Distributed systems understanding applied to identity verification
+## 📚 Study Resources & Notes
 
-![Blockchain](https://img.shields.io/badge/Concept-Distributed%20Systems-8A2BE2?style=flat-square)
-![P2P](https://img.shields.io/badge/Architecture-Decentralized-purple?style=flat-square)
+<div align="center">
+
+| Notes | Covers | Repository |
+|:-:|:--|:-:|
+| <img src="./icons/cisco.svg" width="48" height="48" alt="Cisco" /> | **Cisco CCNA Lab Notes** — hands-on lab notes | [cisco-ccna-lab-notes](https://github.com/GARJE-01/cisco-ccna-lab-notes) |
+| <img src="./icons/paloalto.svg" width="48" height="48" alt="Palo Alto" /> | **Palo Alto Cybersecurity Foundation Notes** | [Palo-Alto-Cybersecurity-Foundation-Notes](https://github.com/GARJE-01/Palo-Alto-Cybersecurity-Foundation-Notes) |
+| <img src="./icons/fortinet.svg" width="48" height="48" alt="Fortinet" /> | **Fortinet NSE 1 Notes** | [NSE-1-Notes](https://github.com/GARJE-01/NSE-1-Notes) |
+| <img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="AWS" /> | **AWS Certified Solutions Architect Associate (SAA-C03)** — study guide (contributor) | [AWS-Certified-Solutions-Architect-Associate-SAA-C03](https://github.com/ChathurangaVKD/AWS-Certified-Solutions-Architect-Associate-SAA-C03) |
+| <img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" /> | **Linux for DevOps Notes** | [Linux-notes](https://github.com/GARJE-01/Linux-notes) |
+
+</div>
 
 ---
 
