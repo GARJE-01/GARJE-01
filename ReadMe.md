@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Typing SVG animation -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&multiline=true&width=700&height=100&lines=Hey%2C+I'm+Mayur+Garje+%F0%9F%91%8B;CCNA+Certified+%7C+Network+Engineer" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&multiline=true&width=700&height=100&lines=Hey%2C+I'm+Mayur+Garje+%F0%9F%91%8B;CCNA+%7C+NSE+1+Certified+%7C+Network+Engineer" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -23,11 +23,11 @@
 
 ```bash
 $ whoami
-> Mayur Garje — Graduate IT Engineer | CCNA Certified ✅
+> Mayur Garje — Graduate IT Engineer | CCNA Certified ✅ | Fortinet NSE 1 Certified ✅
 
 $ cat /etc/profile.d/mayur.conf
 FOCUS         = "Network Engineering"
-CERTIFIED     = "Cisco CCNA ✅ — June 2026"
+CERTIFIED     = "Cisco CCNA ✅ — June 2026 | Fortinet NSE 1 ✅"
 CURRENT       = "Routing, Switching, Subnetting, Network Security"
 BACKGROUND    = "Full-Stack Dev + AI/ML"
 SUPERPOWER    = "I understand how apps, servers & networks talk to each other"
@@ -58,11 +58,14 @@ STATUS        = "Actively seeking entry-level Network Engineering roles"
 
 <div align="center">
 
-### 🎉 Just Passed My CCNA Exam!
+### 🎉 Certified: CCNA & Fortinet NSE 1
 
 ![CCNA](https://img.shields.io/badge/Cisco-CCNA%20Certified%20✅-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![NSE 1](https://img.shields.io/badge/Fortinet-NSE%201%20Certified%20✅-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)
 
 _Cisco Certified Network Associate — Passed June 2026_
+
+[![Credly](https://img.shields.io/badge/Credly-Verify%20My%20Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/mayur-garje)
 
 <br/>
 
@@ -189,6 +192,7 @@ _Cisco Certified Network Associate — Passed June 2026_
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mayur%20Garje-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mayurgarjeofficial)
 [![Email](https://img.shields.io/badge/Email-mayurgarje299%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mayurgarje299@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-GARJE--01-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GARJE-01)
+[![Credly](https://img.shields.io/badge/Credly-Mayur%20Garje-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/mayur-garje)
 
 </div>
 
